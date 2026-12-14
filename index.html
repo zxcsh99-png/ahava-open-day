@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הרשמה למפגש חשיפה – הנדסאים | מכללת אחווה ירכא</title>
+<meta name="description" content="מפגש חשיפה להכשרת הנדסאי חשמל ואלקטרוניקה – 22.12.2026, 18:30, מכללת אחווה ירכא">
+<meta name="theme-color" content="#0a1d30">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1d30;--navy2:#10304a;--brand:#325c74;--brand-soft:#e9f2f7;--amber:#ffc233;--amber-d:#f0a500;--ink:#13293b;--muted:#5b7080;--paper:#f5f8fa;--card:#fff;--line:#dbe6ec}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Heebo','Segoe UI',Arial,sans-serif;background:var(--navy);color:var(--ink);line-height:1.65;display:flex;justify-content:center}
+.wrap{width:100%;max-width:460px;background:var(--paper);overflow:hidden;position:relative}
+.hero{position:relative;color:#fff;padding:26px 22px 92px;text-align:center;background:radial-gradient(420px 280px at 85% -5%,rgba(255,194,51,.22),transparent 70%),radial-gradient(500px 360px at 0% 100%,rgba(80,150,190,.35),transparent 70%),linear-gradient(165deg,var(--navy2),var(--navy) 75%);isolation:isolate}
+.circuit{position:absolute;inset:0;z-index:-1;opacity:.55}
+.logos{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
+.logo-college{width:70px;height:70px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(255,194,51,.9),0 8px 24px rgba(0,0,0,.35);display:block}
+.logo-school{width:76px;height:auto;opacity:.95}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:9px 18px;border-radius:99px;background:#fff;color:var(--navy);font-size:15px;font-weight:800;box-shadow:0 0 0 4px rgba(255,255,255,.16),0 8px 22px rgba(0,0,0,.35)}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--amber-d);box-shadow:0 0 0 3px rgba(255,194,51,.45)}
+h1{font-weight:900;font-size:clamp(46px,14vw,62px);line-height:1.02;margin:20px 0 14px;letter-spacing:-1px}
+h1 span{display:inline-block;color:var(--amber);position:relative;text-shadow:0 0 28px rgba(255,194,51,.45)}
+.sub{font-size:17px;font-weight:500;color:#d6e6f0}
+.sub b{color:#fff;font-weight:800}
+.tracks{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap}
+.track{display:flex;align-items:center;gap:8px;padding:9px 15px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);font-weight:700;font-size:15px}
+.track svg{width:20px;height:20px;stroke:var(--amber);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.event{position:relative;z-index:2;margin:-60px 18px 0;background:var(--card);border-radius:24px;box-shadow:0 18px 40px -12px rgba(10,29,48,.35);overflow:hidden}
+.event-top{display:grid;grid-template-columns:auto 1fr}
+.date{background:linear-gradient(160deg,var(--brand),#244a60);color:#fff;padding:18px 22px;text-align:center;display:flex;flex-direction:column;justify-content:center;min-width:112px}
+.date .day{font-size:56px;font-weight:900;line-height:1;letter-spacing:-2px}
+.date .mon{font-size:15px;font-weight:700;margin-top:4px;color:var(--amber)}
+.date .yr{font-size:13px;opacity:.8}
+.when{padding:16px 18px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.row{display:flex;align-items:center;gap:11px}
+.ico{flex:none;width:36px;height:36px;border-radius:11px;background:var(--brand-soft);display:grid;place-items:center}
+.ico svg{width:19px;height:19px;stroke:var(--brand);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.row small{display:block;font-size:12px;color:var(--muted);line-height:1.2}
+.row strong{display:block;font-size:16px;font-weight:800;line-height:1.3}
+h2{font-size:22px;font-weight:900;margin:0 0 6px}
+.form-card{margin:34px 18px 0;background:#fff;border-radius:24px;padding:26px 20px;box-shadow:0 18px 40px -16px rgba(10,29,48,.3);border:1px solid var(--line)}
+.lead{color:var(--muted);font-size:14.5px;margin-bottom:18px}
+.field{margin-bottom:14px}
+.field label{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px}
+.field label span{color:#d33}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);outline:none}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand);background:#fff;box-shadow:0 0 0 4px var(--brand-soft)}
+.field textarea{min-height:84px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{width:100%;border:0;cursor:pointer;font-family:inherit;margin-top:10px;padding:17px 20px;border-radius:16px;background:linear-gradient(180deg,#ffd15c,var(--amber-d));color:var(--navy);font-weight:900;font-size:19px;box-shadow:0 10px 24px -6px rgba(255,194,51,.55)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.msg{display:none;margin-top:14px;padding:14px;border-radius:14px;font-weight:700;text-align:center}
+.msg.ok{display:block;background:#e6f7ec;color:#17693a}
+.msg.err{display:block;background:#fdeaea;color:#a42222}
+.hp{position:absolute;left:-9999px;opacity:0;height:0}
+footer{margin-top:30px;padding:22px;background:var(--navy);text-align:center;color:#9db4c4;font-size:13px}
+footer img{width:56px;height:56px;border-radius:50%;margin-bottom:8px;box-shadow:0 0 0 2px rgba(255,194,51,.8)}
+footer b{display:block;color:#fff;font-size:15px}
+@media (min-width:520px){body{padding:28px 0;background:radial-gradient(800px 500px at 50% 0,#17446a,var(--navy))}.wrap{border-radius:30px;box-shadow:0 30px 80px rgba(0,0,0,.5)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<svg class="circuit" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" viewBox="0 0 460 560" aria-hidden="true"><g fill="none" stroke="#7fb4d3" stroke-opacity=".28" stroke-width="1.3"><path d="M0 150H70l30 30h90"/><path d="M460 90H380l-26 26h-70"/><path d="M0 330h50l24-24h60"/><path d="M460 300H400l-30 30h-60l-20 20"/><path d="M130 560V470l24-24h80"/><path d="M360 560V500l-20-20"/></g><g fill="#ffc233" fill-opacity=".55"><circle cx="190" cy="180" r="3.5"/><circle cx="284" cy="116" r="3.5"/><circle cx="134" cy="306" r="3.5"/><circle cx="290" cy="350" r="3.5"/><circle cx="234" cy="446" r="3.5"/><circle cx="340" cy="480" r="3.5"/></g></svg>
+<div class="logos"><img class="logo-college" src="data:image/jpeg;base64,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" alt="לוגו מכללת אחווה ירכא"><img class="logo-school" src="data:image/webp;base64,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" alt="סמל בית הספר"></div>
+<div class="chip"><i></i> מפגש חשיפה · שנת הלימודים תשפ״ז</div>
+<h1>העתיד שלך<br><span>מתחיל כאן</span></h1>
+<p class="sub">מכללת אחווה ירכא להכשרת <b>הנדסאים</b> · כיתות י״ג–י״ד</p>
+<div class="tracks"><div class="track"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>הנדסאי חשמל</div><div class="track"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>הנדסאי אלקטרוניקה</div></div>
+</header>
+<div class="event"><div class="event-top">
+<div class="date"><div class="day">22</div><div class="mon">דצמבר</div><div class="yr">2026</div></div>
+<div class="when">
+<div class="row"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 10h18M8 2v4M16 2v4"/></svg></span><div><small>יום</small><strong>שלישי, 22.12.2026</strong></div></div>
+<div class="row"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>שעה</small><strong>18:30</strong></div></div>
+<div class="row"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small>מיקום</small><strong>מכללת אחווה ירכא<br>תיכון אחווה ירכא</strong></div></div>
+</div></div></div>
+<section class="form-card" id="register">
+<h2>הרשמה למפגש</h2>
+<p class="lead">מלאו את הפרטים ונחזור אליכם לאישור ההגעה.</p>
+<form id="f" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+<input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+<input type="hidden" name="_subject" value="הרשמה חדשה – מפגש חשיפה הנדסאים 22.12.2026">
+<div class="field"><label for="name">שם מלא <span>*</span></label><input id="name" name="שם מלא" required autocomplete="name"></div>
+<div class="field"><label for="village">יישוב / כפר <span>*</span></label><input id="village" name="יישוב" required></div>
+<div class="field"><label for="phone">מספר טלפון <span>*</span></label><input id="phone" name="טלפון" type="tel" inputmode="tel" required pattern="[0-9\-\s+]{9,15}" placeholder="050-0000000" autocomplete="tel"></div>
+<div class="field"><label for="email">אימייל</label><input id="email" name="email" type="email" autocomplete="email"></div>
+<div class="row2"><div class="field"><label for="school">בית ספר</label><input id="school" name="בית ספר"></div><div class="field"><label for="who">אני</label><select id="who" name="סטטוס"><option>תלמיד/ה י״ב</option><option>הורה</option><option>אחר</option></select></div></div>
+<div class="field"><label for="track">מסלול מבוקש</label><select id="track" name="מסלול"><option>הנדסאי חשמל</option><option>הנדסאי אלקטרוניקה</option><option>עדיין לא החלטתי</option></select></div>
+<div class="field"><label for="guests">מספר משתתפים</label><input id="guests" name="משתתפים" type="number" min="1" max="10" value="1"></div>
+<div class="field"><label for="notes">הערות</label><textarea id="notes" name="הערות"></textarea></div>
+<button class="btn" type="submit" id="send">שלחו הרשמה</button>
+<div class="msg" id="msg"></div>
+</form>
+</section>
+<footer><img id="fl" alt=""><b>מכללת אחווה ירכא</b>העתיד שלך מתחיל כאן</footer>
+</div>
+<script>
+document.getElementById('fl').src=document.querySelector('.logo-college').src;
+const f=document.getElementById('f'),m=document.getElementById('msg'),b=document.getElementById('send');
+f.addEventListener('submit',async e=>{e.preventDefault();b.disabled=true;m.className='msg';
+try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+if(r.ok){f.reset();m.textContent='תודה! ההרשמה התקבלה, ניצור איתכם קשר בקרוב.';m.className='msg ok'}else throw 0}
+catch(_){m.textContent='אירעה שגיאה, נסו שוב או התקשרו אלינו.';m.className='msg err'}b.disabled=false});
+</script>
+</body>
+</html>
